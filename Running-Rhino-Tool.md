@@ -7,7 +7,7 @@
 ### (2) ファイル構成
 > **Running Rhino Tool 1.7.7**
 >> _[Files]_
->>> JavaScriptファイル
+>>> ``JavaScriptファイル``
 >> 
 >> _[Setting]_
 >>> ``RunFile.db``
