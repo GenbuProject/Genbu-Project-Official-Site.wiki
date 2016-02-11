@@ -1,0 +1,1 @@
+<DIV Align = "Right">Copyright (C) 2015-2016 Genbu Project All Rights Reversed.</P>
